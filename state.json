@@ -126,7 +126,6 @@
   ],
   "quiz_last_subject": "Математика",
   "quiz_slots": [
-    "2026-11-25 16:00",
     "2026-11-26 16:00",
     "2026-11-27 16:00",
     "2026-11-28 16:00",
@@ -262,7 +261,6 @@
     "https://www.positive.news/environment/the-women-putting-community-at-the-heart-of-elephant-conservation/": "2026-10-07T16:22:41.194467+00:00",
     "https://www.positive.news/lifestyle/life-after-a-diagnosis-for-panic-disorder/": "2026-09-27T12:26:58.145102+00:00",
     "https://www.positive.news/society/how-housing-first-is-helping-people-leave-rough-sleeping-behind/": "2026-09-14T13:55:36.532313+00:00",
-    "https://www.sciencedaily.com/releases/2026/09/260902234514.htm": "2026-09-03T18:34:07.646749+00:00",
     "https://www.sciencedaily.com/releases/2026/09/260902234518.htm": "2026-09-04T14:16:46.409447+00:00",
     "https://www.sciencedaily.com/releases/2026/09/260903064229.htm": "2026-09-04T07:02:27.651128+00:00",
     "https://www.sciencedaily.com/releases/2026/09/260903064242.htm": "2026-09-07T13:00:52.241068+00:00",
@@ -358,9 +356,6 @@
     "https://www.smithsonianmag.com/smart-news/workers-excavating-gravel-from-the-danube-river-dredged-up-a-2200-year-old-rusty-treasure-that-could-have-equipped-an-army-180989542/": "2026-09-22T13:28:20.759065+00:00"
   },
   "served_slots": [
-    "2026-11-25 09:00",
-    "2026-11-25 14:00",
-    "2026-11-25 20:00",
     "2026-11-26 09:00",
     "2026-11-26 14:00",
     "2026-11-26 20:00",
