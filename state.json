@@ -132,7 +132,8 @@
     "2026-11-29 16:00",
     "2026-11-30 16:00",
     "2026-12-01 16:00",
-    "2026-12-02 16:00"
+    "2026-12-02 16:00",
+    "2026-12-03 16:00"
   ],
   "sent": {
     "https://phys.org/news/2026-09-ancient-spearheads-reveal-ice-age.html": "2026-09-29T08:22:01.512144+00:00",
@@ -166,7 +167,6 @@
     "https://www.goodnewsnetwork.org/12-yos-annual-diaper-drive-dumps-30000-diapers-off-at-arizona-food-bank/": "2026-09-30T06:37:48.699039+00:00",
     "https://www.goodnewsnetwork.org/135000-shelter-pets-found-forever-homes-in-august-thanks-to-nbcs-annual-adopt-a-thon/": "2026-09-22T13:28:21.930879+00:00",
     "https://www.goodnewsnetwork.org/165mi-bike-trail-through-minnesota-finally-completed-after-30-yrs/": "2026-09-23T11:25:58.652758+00:00",
-    "https://www.goodnewsnetwork.org/a-terrier-rescued-after-spending-2-days-underground-lost-in-a-badger-warren/": "2026-09-04T14:16:46.828451+00:00",
     "https://www.goodnewsnetwork.org/after-30-years-of-estranged-trains-sweden-and-finland-re-connect-their-railway-lines/": "2026-09-05T18:11:51.025227+00:00",
     "https://www.goodnewsnetwork.org/ai-chatbots-will-never-replace-advice-from-elders-say-seven-of-10-in-new-poll/": "2026-10-04T13:09:18.893844+00:00",
     "https://www.goodnewsnetwork.org/antarcticas-wind-farm-saves-122000-gallons-of-diesel-over-15-years-powering-mcmurdo-station/": "2026-10-03T12:27:38.382096+00:00",
@@ -260,10 +260,8 @@
     "https://www.positive.news/environment/the-women-putting-community-at-the-heart-of-elephant-conservation/": "2026-10-07T16:22:41.194467+00:00",
     "https://www.positive.news/lifestyle/life-after-a-diagnosis-for-panic-disorder/": "2026-09-27T12:26:58.145102+00:00",
     "https://www.positive.news/society/how-housing-first-is-helping-people-leave-rough-sleeping-behind/": "2026-09-14T13:55:36.532313+00:00",
-    "https://www.sciencedaily.com/releases/2026/09/260902234518.htm": "2026-09-04T14:16:46.409447+00:00",
     "https://www.sciencedaily.com/releases/2026/09/260903064242.htm": "2026-09-07T13:00:52.241068+00:00",
     "https://www.sciencedaily.com/releases/2026/09/260904000310.htm": "2026-09-05T06:18:35.767721+00:00",
-    "https://www.sciencedaily.com/releases/2026/09/260904000320.htm": "2026-09-04T17:48:14.990949+00:00",
     "https://www.sciencedaily.com/releases/2026/09/260907201601.htm": "2026-09-09T09:37:59.471307+00:00",
     "https://www.sciencedaily.com/releases/2026/09/260907201605.htm": "2026-09-08T14:27:07.943258+00:00",
     "https://www.sciencedaily.com/releases/2026/09/260909005305.htm": "2026-09-09T14:29:04.024426+00:00",
@@ -374,7 +372,9 @@
     "2026-12-01 20:00",
     "2026-12-02 09:00",
     "2026-12-02 14:00",
-    "2026-12-03 09:00"
+    "2026-12-03 09:00",
+    "2026-12-03 14:00",
+    "2026-12-03 20:00"
   ],
   "update_offset": 999381872,
   "votes": {
