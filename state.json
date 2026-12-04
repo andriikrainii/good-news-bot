@@ -132,7 +132,8 @@
     "2026-11-30 16:00",
     "2026-12-01 16:00",
     "2026-12-02 16:00",
-    "2026-12-03 16:00"
+    "2026-12-03 16:00",
+    "2026-12-04 16:00"
   ],
   "sent": {
     "https://phys.org/news/2026-09-ancient-spearheads-reveal-ice-age.html": "2026-09-29T08:22:01.512144+00:00",
@@ -165,7 +166,6 @@
     "https://www.goodnewsnetwork.org/12-yos-annual-diaper-drive-dumps-30000-diapers-off-at-arizona-food-bank/": "2026-09-30T06:37:48.699039+00:00",
     "https://www.goodnewsnetwork.org/135000-shelter-pets-found-forever-homes-in-august-thanks-to-nbcs-annual-adopt-a-thon/": "2026-09-22T13:28:21.930879+00:00",
     "https://www.goodnewsnetwork.org/165mi-bike-trail-through-minnesota-finally-completed-after-30-yrs/": "2026-09-23T11:25:58.652758+00:00",
-    "https://www.goodnewsnetwork.org/after-30-years-of-estranged-trains-sweden-and-finland-re-connect-their-railway-lines/": "2026-09-05T18:11:51.025227+00:00",
     "https://www.goodnewsnetwork.org/ai-chatbots-will-never-replace-advice-from-elders-say-seven-of-10-in-new-poll/": "2026-10-04T13:09:18.893844+00:00",
     "https://www.goodnewsnetwork.org/antarcticas-wind-farm-saves-122000-gallons-of-diesel-over-15-years-powering-mcmurdo-station/": "2026-10-03T12:27:38.382096+00:00",
     "https://www.goodnewsnetwork.org/arthritis-drug-demonstrates-substantial-hair-regrowth-in-1400-alopecia-patients/": "2026-09-10T11:10:54.232088+00:00",
@@ -368,7 +368,8 @@
     "2026-12-03 14:00",
     "2026-12-03 20:00",
     "2026-12-04 09:00",
-    "2026-12-04 14:00"
+    "2026-12-04 14:00",
+    "2026-12-04 20:00"
   ],
   "update_offset": 999381872,
   "votes": {
