@@ -126,7 +126,6 @@
   ],
   "quiz_last_subject": "Математика",
   "quiz_slots": [
-    "2026-11-29 16:00",
     "2026-11-30 16:00",
     "2026-12-01 16:00",
     "2026-12-02 16:00",
@@ -182,7 +181,6 @@
     "https://www.goodnewsnetwork.org/events061005/": "2026-10-06T16:46:27.098485+00:00",
     "https://www.goodnewsnetwork.org/exceptional-detection-rates-of-bladder-cancer-recorded-in-study-of-simple-yet-state-of-the-art-test/": "2026-09-23T06:04:37.458749+00:00",
     "https://www.goodnewsnetwork.org/family-sells-650-acres-on-east-texas-lake-to-become-state-park-saying-land-is-part-of-my-soul/": "2026-10-16T11:54:06.729010+00:00",
-    "https://www.goodnewsnetwork.org/firm-buys-texas-coal-plant-to-leverage-its-grid-connections-for-new-massive-solar-project/": "2026-09-07T18:23:38.754960+00:00",
     "https://www.goodnewsnetwork.org/first-permit-to-clean-up-old-mine-waste-issued-for-wa-state-under-2024-good-samaritan-act/": "2026-09-11T18:38:41.948711+00:00",
     "https://www.goodnewsnetwork.org/fitted-with-a-berlin-heart-little-macs-is-absolutely-thriving-while-he-waits-for-a-heart-transplant/": "2026-09-08T09:34:36.211441+00:00",
     "https://www.goodnewsnetwork.org/following-timor-lestes-triumph-all-of-southeast-asia-has-eliminated-trachoma/": "2026-09-14T13:55:36.107649+00:00",
@@ -338,9 +336,6 @@
     "https://www.smithsonianmag.com/smart-news/workers-excavating-gravel-from-the-danube-river-dredged-up-a-2200-year-old-rusty-treasure-that-could-have-equipped-an-army-180989542/": "2026-09-22T13:28:20.759065+00:00"
   },
   "served_slots": [
-    "2026-11-29 09:00",
-    "2026-11-29 14:00",
-    "2026-11-29 20:00",
     "2026-11-30 09:00",
     "2026-11-30 14:00",
     "2026-11-30 20:00",
