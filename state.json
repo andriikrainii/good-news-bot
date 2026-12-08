@@ -132,21 +132,19 @@
     "2026-12-04 16:00",
     "2026-12-05 16:00",
     "2026-12-06 16:00",
-    "2026-12-07 16:00"
+    "2026-12-07 16:00",
+    "2026-12-08 16:00"
   ],
   "sent": {
     "https://phys.org/news/2026-09-ancient-spearheads-reveal-ice-age.html": "2026-09-29T08:22:01.512144+00:00",
-    "https://phys.org/news/2026-09-beatles-permeated-papers-academic-disciplines.html": "2026-09-09T18:30:50.912139+00:00",
     "https://phys.org/news/2026-09-community-archaeology-uncovers-major-monastery.html": "2026-10-01T06:07:10.070482+00:00",
     "https://phys.org/news/2026-09-crop-reshaped-bronze-age-europe.html": "2026-09-10T09:49:50.749365+00:00",
     "https://phys.org/news/2026-09-cultures-children-peers.html": "2026-09-29T20:41:48.109816+00:00",
     "https://phys.org/news/2026-09-daughter-households-greater-happiness-son.html": "2026-09-24T17:57:19.898380+00:00",
-    "https://phys.org/news/2026-09-global-dataset-immigrating.html": "2026-09-09T14:29:04.577361+00:00",
     "https://phys.org/news/2026-09-group-dissenters-stronger-arguments.html": "2026-10-04T06:46:44.869318+00:00",
     "https://phys.org/news/2026-09-history-rewritten-archaeological-site-morocco.html": "2026-09-16T06:08:19.557268+00:00",
     "https://phys.org/news/2026-09-lebanon-years-climate-landscape-history.html": "2026-09-15T07:38:46.180189+00:00",
     "https://phys.org/news/2026-09-nightstand-empathy-cognitive-health.html": "2026-09-30T06:37:49.199241+00:00",
-    "https://phys.org/news/2026-09-prehistoric-builders-hauled-tonne-stones.html": "2026-09-09T09:37:59.010289+00:00",
     "https://phys.org/news/2026-09-short-good.html": "2026-10-01T13:03:15.260957+00:00",
     "https://phys.org/news/2026-09-smart-pen-pressure-movement-children.html": "2026-09-14T06:08:34.114632+00:00",
     "https://phys.org/news/2026-09-statistical-method-flag-hidden-anomalies.html": "2026-09-29T15:42:46.880608+00:00",
@@ -244,8 +242,6 @@
     "https://www.positive.news/environment/the-women-putting-community-at-the-heart-of-elephant-conservation/": "2026-10-07T16:22:41.194467+00:00",
     "https://www.positive.news/lifestyle/life-after-a-diagnosis-for-panic-disorder/": "2026-09-27T12:26:58.145102+00:00",
     "https://www.positive.news/society/how-housing-first-is-helping-people-leave-rough-sleeping-behind/": "2026-09-14T13:55:36.532313+00:00",
-    "https://www.sciencedaily.com/releases/2026/09/260907201601.htm": "2026-09-09T09:37:59.471307+00:00",
-    "https://www.sciencedaily.com/releases/2026/09/260909005305.htm": "2026-09-09T14:29:04.024426+00:00",
     "https://www.sciencedaily.com/releases/2026/09/260909231729.htm": "2026-09-12T11:15:17.668098+00:00",
     "https://www.sciencedaily.com/releases/2026/09/260911003852.htm": "2026-09-12T06:30:47.789210+00:00",
     "https://www.sciencedaily.com/releases/2026/09/260911214238.htm": "2026-09-12T17:02:11.755172+00:00",
@@ -351,7 +347,9 @@
     "2026-12-07 09:00",
     "2026-12-07 14:00",
     "2026-12-07 20:00",
-    "2026-12-08 09:00"
+    "2026-12-08 09:00",
+    "2026-12-08 14:00",
+    "2026-12-08 20:00"
   ],
   "update_offset": 999381872,
   "votes": {
