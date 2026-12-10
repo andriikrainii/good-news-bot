@@ -126,7 +126,6 @@
   ],
   "quiz_last_subject": "Математика",
   "quiz_slots": [
-    "2026-12-02 16:00",
     "2026-12-03 16:00",
     "2026-12-04 16:00",
     "2026-12-05 16:00",
@@ -180,7 +179,6 @@
     "https://www.goodnewsnetwork.org/historic-philanthropic-gift-will-expand-veterinary-care-access-to-millions-of-americans-and-their-pets/": "2026-09-21T11:05:45.259870+00:00",
     "https://www.goodnewsnetwork.org/homeless-guy-famous-for-playing-piano-in-church-raising-50k/": "2026-09-14T06:08:33.624709+00:00",
     "https://www.goodnewsnetwork.org/hotel-staff-give-girls-lost-plushie-the-vip-treatment-before-sending-her-home-with-a-note-look/": "2026-09-12T06:30:48.168995+00:00",
-    "https://www.goodnewsnetwork.org/humanitys-3rd-visit-to-mercury-kicks-off-with-the-successful-arrival-of-bepicolombo-mission/": "2026-09-11T06:37:55.736540+00:00",
     "https://www.goodnewsnetwork.org/italian-biomethane-plant-comes-online-providing-renewable-gas-supply-to-over-3000-homes/": "2026-10-15T11:41:18.576754+00:00",
     "https://www.goodnewsnetwork.org/largest-private-conservation-project-in-the-us-hits-major-milestone-as-free-roaming-bison-pass-1000/": "2026-10-16T11:54:06.389142+00:00",
     "https://www.goodnewsnetwork.org/like-caring-for-a-pet-the-app-that-lets-you-know-if-your-neighborhood-tree-is-thirsty/": "2026-10-12T15:42:16.544292+00:00",
@@ -223,7 +221,6 @@
     "https://www.goodnewsnetwork.org/worlds-heaviest-pumpkin-sets-incredible-new-record-at-2856-lbs/": "2026-10-14T13:38:11.860758+00:00",
     "https://www.goodnewsnetwork.org/worlds-largest-glacial-archeology-expedition-recovers-48-stone-age-arrowheads-and-shafts/": "2026-10-10T07:15:27.127435+00:00",
     "https://www.goodnewsnetwork.org/youre-walking-dad-surprises-children-having-recovered-ability-to-walk-after-serious-brain-injury/": "2026-10-11T09:01:40.064199+00:00",
-    "https://www.optimistdaily.com/2026/09/at-home-urine-test-spots-bladder-cancer-in-nine-of-ten-cases/": "2026-09-11T06:37:54.282916+00:00",
     "https://www.optimistdaily.com/2026/09/baked-bites-how-frisco-students-turned-a-passion-for-baking-into-a-force-for-community-change/": "2026-09-16T11:46:50.876451+00:00",
     "https://www.optimistdaily.com/2026/09/can-dogs-sniff-out-cancer-new-ai-study-shows-promise/": "2026-09-21T11:05:46.228828+00:00",
     "https://www.optimistdaily.com/2026/09/ethiopias-green-legacy-initiative-is-turning-citizens-into-foresters/": "2026-09-25T12:13:51.581680+00:00",
@@ -322,8 +319,6 @@
     "https://www.smithsonianmag.com/smart-news/workers-excavating-gravel-from-the-danube-river-dredged-up-a-2200-year-old-rusty-treasure-that-could-have-equipped-an-army-180989542/": "2026-09-22T13:28:20.759065+00:00"
   },
   "served_slots": [
-    "2026-12-02 09:00",
-    "2026-12-02 14:00",
     "2026-12-03 09:00",
     "2026-12-03 14:00",
     "2026-12-03 20:00",
@@ -344,7 +339,8 @@
     "2026-12-08 20:00",
     "2026-12-09 09:00",
     "2026-12-09 14:00",
-    "2026-12-09 20:00"
+    "2026-12-09 20:00",
+    "2026-12-10 09:00"
   ],
   "update_offset": 999381872,
   "votes": {
