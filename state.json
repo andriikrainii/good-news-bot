@@ -126,7 +126,6 @@
   ],
   "quiz_last_subject": "Математика",
   "quiz_slots": [
-    "2026-12-04 16:00",
     "2026-12-05 16:00",
     "2026-12-06 16:00",
     "2026-12-07 16:00",
@@ -180,7 +179,6 @@
     "https://www.goodnewsnetwork.org/like-caring-for-a-pet-the-app-that-lets-you-know-if-your-neighborhood-tree-is-thirsty/": "2026-10-12T15:42:16.544292+00:00",
     "https://www.goodnewsnetwork.org/local-opinion-and-involvement-found-as-key-determinant-in-worlds-conservation-success-stories/": "2026-10-09T16:07:26.126634+00:00",
     "https://www.goodnewsnetwork.org/massive-70lb-dog-the-size-of-baby-hippo-sheds-lbs/": "2026-10-18T06:01:47.841250+00:00",
-    "https://www.goodnewsnetwork.org/massive-footprints-reveal-first-ever-adult-t-rex-trackway/": "2026-09-13T06:00:52.158971+00:00",
     "https://www.goodnewsnetwork.org/millions-channeled-to-irrigation-improvements-leak-repairs-along-colorado-river-by-corporate-coalition/": "2026-09-27T08:02:25.358807+00:00",
     "https://www.goodnewsnetwork.org/montana-high-school-softball-player-discovered-long-lost-sister-on-opposing-team/": "2026-10-13T09:19:18.887037+00:00",
     "https://www.goodnewsnetwork.org/nearly-200-year-old-tortoise-becomes-first-to-contribute-extraordinary-epigenome-to-aging-research/": "2026-10-10T13:49:57.256240+00:00",
@@ -230,7 +228,6 @@
     "https://www.positive.news/environment/the-women-putting-community-at-the-heart-of-elephant-conservation/": "2026-10-07T16:22:41.194467+00:00",
     "https://www.positive.news/lifestyle/life-after-a-diagnosis-for-panic-disorder/": "2026-09-27T12:26:58.145102+00:00",
     "https://www.positive.news/society/how-housing-first-is-helping-people-leave-rough-sleeping-behind/": "2026-09-14T13:55:36.532313+00:00",
-    "https://www.sciencedaily.com/releases/2026/09/260911214305.htm": "2026-09-13T06:00:52.682814+00:00",
     "https://www.sciencedaily.com/releases/2026/09/260911214306.htm": "2026-09-13T11:42:16.462216+00:00",
     "https://www.sciencedaily.com/releases/2026/09/260914102429.htm": "2026-09-15T13:28:18.191181+00:00",
     "https://www.sciencedaily.com/releases/2026/09/260914102445.htm": "2026-09-15T18:07:53.131322+00:00",
@@ -311,9 +308,6 @@
     "https://www.smithsonianmag.com/smart-news/workers-excavating-gravel-from-the-danube-river-dredged-up-a-2200-year-old-rusty-treasure-that-could-have-equipped-an-army-180989542/": "2026-09-22T13:28:20.759065+00:00"
   },
   "served_slots": [
-    "2026-12-04 09:00",
-    "2026-12-04 14:00",
-    "2026-12-04 20:00",
     "2026-12-05 09:00",
     "2026-12-05 14:00",
     "2026-12-05 20:00",
@@ -332,7 +326,8 @@
     "2026-12-10 09:00",
     "2026-12-11 09:00",
     "2026-12-11 14:00",
-    "2026-12-11 20:00"
+    "2026-12-11 20:00",
+    "2026-12-12 09:00"
   ],
   "update_offset": 999381872,
   "votes": {
