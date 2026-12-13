@@ -126,7 +126,6 @@
   ],
   "quiz_last_subject": "Математика",
   "quiz_slots": [
-    "2026-12-05 16:00",
     "2026-12-06 16:00",
     "2026-12-07 16:00",
     "2026-12-08 16:00",
@@ -166,7 +165,6 @@
     "https://www.goodnewsnetwork.org/couple-fosters-59-dogs-in-retirement-we-love-to-get-them-out-of-the-kennels/": "2026-09-21T06:13:13.866954+00:00",
     "https://www.goodnewsnetwork.org/daughter-gets-to-join-dad-as-co-pilot-with-mom-serving-on-cabin-crew/": "2026-10-10T18:41:42.648088+00:00",
     "https://www.goodnewsnetwork.org/drape-some-of-this-plant-armor-fabric-over-a-strawberry-patch-to-triple-yields-with-less-pesticides/": "2026-10-16T17:21:15.263454+00:00",
-    "https://www.goodnewsnetwork.org/elephants-can-think-before-they-act-and-resist-impulsive-behavior/": "2026-09-13T11:42:15.918781+00:00",
     "https://www.goodnewsnetwork.org/esas-new-sentinel-3c-satellite-makes-its-debut-with-sumptuous-images-of-italy-and-the-arctic/": "2026-10-16T06:22:08.100255+00:00",
     "https://www.goodnewsnetwork.org/events061005/": "2026-10-06T16:46:27.098485+00:00",
     "https://www.goodnewsnetwork.org/exceptional-detection-rates-of-bladder-cancer-recorded-in-study-of-simple-yet-state-of-the-art-test/": "2026-09-23T06:04:37.458749+00:00",
@@ -195,7 +193,6 @@
     "https://www.goodnewsnetwork.org/orphaned-rescued-and-rewilded-female-gorilla-becomes-a-mother-in-historic-conservation-success/": "2026-10-06T10:07:13.927337+00:00",
     "https://www.goodnewsnetwork.org/pomegranates-walnuts-and-berries-could-unlock-heart-failure-treatment-with-urolithin-a/": "2026-10-05T06:55:08.120515+00:00",
     "https://www.goodnewsnetwork.org/portuguese-company-turns-cork-wood-into-limitless-material-even-to-insulate-spacecraft/": "2026-09-24T12:54:01.775008+00:00",
-    "https://www.goodnewsnetwork.org/researchers-use-math-to-ensure-a-wordle-win-99-of-the-time/": "2026-09-13T17:03:31.105051+00:00",
     "https://www.goodnewsnetwork.org/resilient-french-farmers-use-warming-climate-to-grow-the-countrys-own-tropical-fruit/": "2026-09-29T08:22:01.061330+00:00",
     "https://www.goodnewsnetwork.org/rural-french-mayors-rally-to-save-their-local-cafe-bistro-and-help-reverse-national-trend/": "2026-09-22T07:47:00.217527+00:00",
     "https://www.goodnewsnetwork.org/saudi-solar-park-proves-brilliant-breeding-ground-for-threatened-sand-gazelles/": "2026-10-07T16:22:40.633368+00:00",
@@ -228,7 +225,6 @@
     "https://www.positive.news/environment/the-women-putting-community-at-the-heart-of-elephant-conservation/": "2026-10-07T16:22:41.194467+00:00",
     "https://www.positive.news/lifestyle/life-after-a-diagnosis-for-panic-disorder/": "2026-09-27T12:26:58.145102+00:00",
     "https://www.positive.news/society/how-housing-first-is-helping-people-leave-rough-sleeping-behind/": "2026-09-14T13:55:36.532313+00:00",
-    "https://www.sciencedaily.com/releases/2026/09/260911214306.htm": "2026-09-13T11:42:16.462216+00:00",
     "https://www.sciencedaily.com/releases/2026/09/260914102429.htm": "2026-09-15T13:28:18.191181+00:00",
     "https://www.sciencedaily.com/releases/2026/09/260914102445.htm": "2026-09-15T18:07:53.131322+00:00",
     "https://www.sciencedaily.com/releases/2026/09/260915100137.htm": "2026-09-16T17:06:58.923821+00:00",
@@ -308,9 +304,6 @@
     "https://www.smithsonianmag.com/smart-news/workers-excavating-gravel-from-the-danube-river-dredged-up-a-2200-year-old-rusty-treasure-that-could-have-equipped-an-army-180989542/": "2026-09-22T13:28:20.759065+00:00"
   },
   "served_slots": [
-    "2026-12-05 09:00",
-    "2026-12-05 14:00",
-    "2026-12-05 20:00",
     "2026-12-06 09:00",
     "2026-12-06 14:00",
     "2026-12-06 20:00",
