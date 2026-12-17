@@ -128,7 +128,8 @@
   "quiz_slots": [
     "2026-12-11 16:00",
     "2026-12-13 16:00",
-    "2026-12-16 16:00"
+    "2026-12-16 16:00",
+    "2026-12-17 16:00"
   ],
   "sent": {
     "https://phys.org/news/2026-09-ancient-spearheads-reveal-ice-age.html": "2026-09-29T08:22:01.512144+00:00",
@@ -212,7 +213,6 @@
     "https://www.positive.news/lifestyle/life-after-a-diagnosis-for-panic-disorder/": "2026-09-27T12:26:58.145102+00:00",
     "https://www.sciencedaily.com/releases/2026/09/260918024808.htm": "2026-09-19T11:10:04.102262+00:00",
     "https://www.sciencedaily.com/releases/2026/09/260918024812.htm": "2026-09-20T06:07:11.814961+00:00",
-    "https://www.sciencedaily.com/releases/2026/09/260918024816.htm": "2026-09-18T18:21:05.247156+00:00",
     "https://www.sciencedaily.com/releases/2026/09/260919031022.htm": "2026-09-20T11:17:51.611781+00:00",
     "https://www.sciencedaily.com/releases/2026/09/260919031030.htm": "2026-09-21T06:13:13.466947+00:00",
     "https://www.sciencedaily.com/releases/2026/09/260919031033.htm": "2026-09-20T17:39:39.011035+00:00",
@@ -291,7 +291,8 @@
     "2026-12-16 14:00",
     "2026-12-16 20:00",
     "2026-12-17 09:00",
-    "2026-12-17 14:00"
+    "2026-12-17 14:00",
+    "2026-12-17 20:00"
   ],
   "update_offset": 999381872,
   "votes": {
