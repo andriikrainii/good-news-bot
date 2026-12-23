@@ -126,7 +126,6 @@
   ],
   "quiz_last_subject": "Математика",
   "quiz_slots": [
-    "2026-12-16 16:00",
     "2026-12-17 16:00",
     "2026-12-18 16:00",
     "2026-12-19 16:00",
@@ -252,9 +251,6 @@
     "https://www.smithsonianmag.com/smart-news/where-did-bats-originate-huge-genetic-study-may-have-settled-the-longstanding-debate-and-rewritten-the-creatures-evolutionary-tree-180989568/": "2026-09-27T17:17:08.866345+00:00"
   },
   "served_slots": [
-    "2026-12-16 09:00",
-    "2026-12-16 14:00",
-    "2026-12-16 20:00",
     "2026-12-17 09:00",
     "2026-12-17 14:00",
     "2026-12-17 20:00",
