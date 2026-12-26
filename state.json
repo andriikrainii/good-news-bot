@@ -132,7 +132,8 @@
     "2026-12-22 16:00",
     "2026-12-23 16:00",
     "2026-12-24 16:00",
-    "2026-12-25 16:00"
+    "2026-12-25 16:00",
+    "2026-12-26 16:00"
   ],
   "sent": {
     "https://phys.org/news/2026-09-ancient-spearheads-reveal-ice-age.html": "2026-09-29T08:22:01.512144+00:00",
@@ -233,8 +234,7 @@
     "https://www.smithsonianmag.com/science-nature/ancient-pottery-reveals-the-earliest-known-traces-of-chocolate-east-of-the-mississippi-painting-a-picture-of-connection-in-the-americas-180989559/": "2026-10-03T06:27:35.193844+00:00",
     "https://www.smithsonianmag.com/smart-news/see-the-stunning-winners-of-the-wildlife-photographer-of-the-year-contest-capturing-the-splendor-and-drama-of-nature-180989681/": "2026-10-15T11:41:19.143699+00:00",
     "https://www.smithsonianmag.com/smart-news/two-heads-are-better-than-one-rare-double-headed-turtle-hatchling-discovered-on-cape-cod-180989579/": "2026-09-29T15:42:47.705159+00:00",
-    "https://www.smithsonianmag.com/smart-news/watch-five-adorable-newborn-cheetah-cubs-grow-on-a-livestream-from-the-smithsonians-conservation-biology-institute-180989669/": "2026-10-11T12:40:21.222206+00:00",
-    "https://www.smithsonianmag.com/smart-news/where-did-bats-originate-huge-genetic-study-may-have-settled-the-longstanding-debate-and-rewritten-the-creatures-evolutionary-tree-180989568/": "2026-09-27T17:17:08.866345+00:00"
+    "https://www.smithsonianmag.com/smart-news/watch-five-adorable-newborn-cheetah-cubs-grow-on-a-livestream-from-the-smithsonians-conservation-biology-institute-180989669/": "2026-10-11T12:40:21.222206+00:00"
   },
   "served_slots": [
     "2026-12-19 09:00",
@@ -259,7 +259,8 @@
     "2026-12-25 14:00",
     "2026-12-25 20:00",
     "2026-12-26 09:00",
-    "2026-12-26 14:00"
+    "2026-12-26 14:00",
+    "2026-12-26 20:00"
   ],
   "update_offset": 999381872,
   "votes": {
