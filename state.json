@@ -126,7 +126,6 @@
   ],
   "quiz_last_subject": "Математика",
   "quiz_slots": [
-    "2026-12-25 16:00",
     "2026-12-26 16:00",
     "2026-12-27 16:00",
     "2026-12-29 16:00",
@@ -206,9 +205,6 @@
     "https://www.smithsonianmag.com/smart-news/watch-five-adorable-newborn-cheetah-cubs-grow-on-a-livestream-from-the-smithsonians-conservation-biology-institute-180989669/": "2026-10-11T12:40:21.222206+00:00"
   },
   "served_slots": [
-    "2026-12-25 09:00",
-    "2026-12-25 14:00",
-    "2026-12-25 20:00",
     "2026-12-26 09:00",
     "2026-12-26 14:00",
     "2026-12-26 20:00",
