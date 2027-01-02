@@ -131,12 +131,12 @@
     "2026-12-29 16:00",
     "2026-12-30 16:00",
     "2026-12-31 16:00",
-    "2027-01-01 16:00"
+    "2027-01-01 16:00",
+    "2027-01-02 16:00"
   ],
   "sent": {
     "https://phys.org/news/2026-10-sunken-silk-road-city-reveals.html": "2026-10-05T06:55:08.601283+00:00",
     "https://reasonstobecheerful.world/young-adults-are-building-safe-spaces-for-unhoused-peers/": "2026-10-16T06:22:08.429073+00:00",
-    "https://www.goodnewsnetwork.org/100m-ghost-lobster-goes-to-college/": "2026-10-04T17:38:39.341298+00:00",
     "https://www.goodnewsnetwork.org/daughter-gets-to-join-dad-as-co-pilot-with-mom-serving-on-cabin-crew/": "2026-10-10T18:41:42.648088+00:00",
     "https://www.goodnewsnetwork.org/drape-some-of-this-plant-armor-fabric-over-a-strawberry-patch-to-triple-yields-with-less-pesticides/": "2026-10-16T17:21:15.263454+00:00",
     "https://www.goodnewsnetwork.org/esas-new-sentinel-3c-satellite-makes-its-debut-with-sumptuous-images-of-italy-and-the-arctic/": "2026-10-16T06:22:08.100255+00:00",
@@ -222,7 +222,8 @@
     "2027-01-01 14:00",
     "2027-01-01 20:00",
     "2027-01-02 09:00",
-    "2027-01-02 14:00"
+    "2027-01-02 14:00",
+    "2027-01-02 20:00"
   ],
   "update_offset": 999381872,
   "votes": {
